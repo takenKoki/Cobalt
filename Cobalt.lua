@@ -1,5 +1,3 @@
-run_on_actor(getactors()[1], [==[
-
 --[[
     Cobalt
     A runtime developer tool to monitor and intercept network traffic
@@ -25845,5 +25843,3 @@ end
 for _, ScriptRef in next, ScriptsToRun do
     Defer(LoadScript, ScriptRef)
 end
-
-]==])
